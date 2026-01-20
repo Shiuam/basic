@@ -39,8 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-desktop.ini
-*.url
-*.docx
-node_modules/
